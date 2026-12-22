@@ -1,0 +1,85 @@
+{
+  "projects": [
+    {
+      "id": "pagepal",
+      "title": "PagePal",
+      "language": "C++",
+      "category": "C++",
+      "tags": ["C++", "OOP", "CLI & State"],
+      "summary": "Console catalog, borrowing, search, and review CRUD prototype using inheritance (Item, Book, Magazine) and input checks.",
+      "repoUrl": "https://github.com/MuslimZaidi25/backend-portfolio",
+      "screenshot": null,
+      "screenshotAlt": "Deferred: PagePal CLI menu and catalog screenshot.",
+      "evidenceNote": "Screenshots deferred; source code verified in PagePal_2.cpp.",
+      "caseStudy": {
+        "overview": "Console-based library catalog and review prototype in C++ modeling books, magazines, borrowing state, search, and reviews.",
+        "problem": "Small catalog workflows need structured item attributes and borrow-state checks rather than untyped console prompts.",
+        "usersAndUseCase": "Students or solo evaluators inspecting object-oriented CLI state management without a database.",
+        "objectivesAndScope": "Implement inheritance, duplicate-ID checks, borrow/return toggles, title search, and review CRUD in memory.",
+        "technologiesAndMethods": "C++ classes, inheritance, fixed arrays (100 capacity), and cin/getline console validation.",
+        "implementationApproach": "Built Item as a base class for Book and Magazine, paired with BorrowManager, SearchUtility, and Review helpers.",
+        "keyOutputsAndFeatures": "Add/display books and magazines, search by title, borrow/return items, and add/view/edit/delete reviews.",
+        "evidenceAndDiagrams": "Item -> (Book, Magazine); BorrowManager & SearchUtility operate on fixed arrays. Terminal PNGs deferred until pre-submission sweep.",
+        "challengesAndFixes": "Handled empty string prompts, duplicate IDs, and magazine month validation; input buffer edge cases remain documented.",
+        "testingAndEvaluation": "Compiled and exercised menu flows manually in terminal/online compiler; no automated test suite.",
+        "resultsAndLimitations": "Fixed 100-item arrays, no disk persistence, case-sensitive title matching, and known ID/review validation gaps.",
+        "lessonsAndFutureImprovements": "Replace raw arrays with std::vector, add file/SQL persistence, and separate UI prompts from domain logic.",
+        "sourceAndArtifactLinks": ["PagePal_2.cpp (local/coursework source)", "assets/screenshots/ (pending upload)"]
+      }
+    },
+    {
+      "id": "hangman-game",
+      "title": "Hangman-Game",
+      "language": "C++",
+      "category": "C++",
+      "tags": ["C++", "CLI & State"],
+      "summary": "Interactive CLI word-guessing game managing difficulty modes, attempt counters, and guess state vectors.",
+      "repoUrl": "https://github.com/MuslimZaidi25/backend-portfolio",
+      "screenshot": null,
+      "screenshotAlt": "Deferred: Hangman-Game terminal round screenshot.",
+      "evidenceNote": "Screenshots deferred; source code verified in Hangman-Game.cpp.",
+      "caseStudy": {
+        "overview": "Turn-based console word-guessing game in C++ with selectable difficulty presets and live masked-word rendering.",
+        "problem": "Game loops require clean separation between secret target text, revealed letter masks, and remaining attempts.",
+        "usersAndUseCase": "Casual CLI play and inspection of basic C++ state-tracking loops.",
+        "objectivesAndScope": "Seed random word selection, map Easy/Medium/Hard to attempt limits, reveal matching letters, and detect win/loss.",
+        "technologiesAndMethods": "C++ std::vector<bool>, std::string, srand/rand seeding, and console I/O.",
+        "implementationApproach": "Initialized a parallel guessed boolean vector per word and updated it on each character guess.",
+        "keyOutputsAndFeatures": "Player greeting, difficulty selection (6/4/3 attempts), masked output, wrong-guess decrement, and end-state summary.",
+        "evidenceAndDiagrams": "Start -> Select Mode -> [Guess -> Mask/Decrement] -> Win/Loss. Terminal PNGs deferred until pre-submission sweep.",
+        "challengesAndFixes": "Verified win detection across all slots; repeat guesses and uppercase/non-letter inputs remain unguarded.",
+        "testingAndEvaluation": "Tested winning rounds, wrong-guess exhaustion, and mode selection manually in an interactive runner.",
+        "resultsAndLimitations": "In-memory word list, case-sensitive matching, no repeat-guess tracking, and no persistence.",
+        "lessonsAndFutureImprovements": "Normalize input casing, track guessed letters in a set, and load external word lists.",
+        "sourceAndArtifactLinks": ["Hangman-Game.cpp (local/coursework source)", "assets/screenshots/ (pending upload)"]
+      }
+    },
+    {
+      "id": "slot-machine",
+      "title": "Slot-Machine",
+      "language": "Python",
+      "category": "Python",
+      "tags": ["Python", "CLI & State"],
+      "summary": "Text-based simulation covering deposit/bet validation, balance checks, randomized spin generation, and payout calculation.",
+      "repoUrl": "https://github.com/MuslimZaidi25/backend-portfolio",
+      "screenshot": null,
+      "screenshotAlt": "Deferred: Slot-Machine CLI spin and balance screenshot.",
+      "evidenceNote": "Screenshots deferred; tutorial-derived structure disclosed in case study.",
+      "caseStudy": {
+        "overview": "Command-line Python slot machine simulation tracking deposits, per-line bets, reel generation, and net balance changes.",
+        "problem": "Financial/state simulations must enforce bounds on deposits, line counts, and total wagers before mutating balances.",
+        "usersAndUseCase": "Educational review of Python input validation, weighted sampling, and payout math.",
+        "objectivesAndScope": "Validate positive deposits, 1-3 lines, per-line bet bounds, spin a 3x3 grid, and compute winning lines.",
+        "technologiesAndMethods": "Python 3, random module, dictionaries for symbol weights/payouts, and CLI loops.",
+        "implementationApproach": "Built weighted symbol pools per column, printed row-wise grids, and summed payouts for matching horizontal lines.",
+        "keyOutputsAndFeatures": "Deposit loop, line/bet validation, balance guard against overdrafts, 3x3 spin display, and session exit summary.",
+        "evidenceAndDiagrams": "Deposit -> (Lines & Bet Check -> 3x3 Spin -> Payout Delta) -> Quit Summary. Terminal PNGs deferred.",
+        "challengesAndFixes": "Prevented bets exceeding current balance using isdigit and range checks; non-ASCII/negative edge cases remain basic.",
+        "testingAndEvaluation": "Executed interactive spins, overdraft rejections, and quit flows manually; no unit tests.",
+        "resultsAndLimitations": "Tutorial-derived structure (explicitly disclosed), CLI-only, no persistence, and basic numeric validation.",
+        "lessonsAndFutureImprovements": "Add pytest unit tests for payout math, decouple RNG for deterministic checks, and document tutorial references.",
+        "sourceAndArtifactLinks": ["slot_machine.py (tutorial-derived coursework)", "assets/screenshots/ (pending upload)"]
+      }
+    }
+  ]
+}
